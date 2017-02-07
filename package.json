@@ -11,15 +11,15 @@
     "babel-preset-stage-0": "^6.22.0",
     "rimraf": "^2.5.4"
   },
- "repository": {
+  "repository": {
     "type": "git",
     "url": "git+https://github.com/veenedu/react-easy-grid.git"
-  },  
+  },
   "scripts": {
     "prebuild": "rimraf dist",
-    "build": "babel src -d dist --copy-files --ignore *.test.js",
-    "build:watch": "npm run build -- --watch",
-    "start:watch": "nodemon dist/index.js --ignore dist"
+    "build": "node init && babel src -d dist --copy-files --ignore *.test.js",
+    "build:watch": "node init && npm run build -- --watch",
+    "start:watch": "node init && nodemon dist/index.js --ignore dist"
   },
   "dependencies": {
     "babel-preset-react": "^6.22.0"
